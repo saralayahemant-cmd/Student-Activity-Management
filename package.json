@@ -1,0 +1,30 @@
+{
+  "name": "stuact",
+  "version": "1.0.0",
+  "description": "Student Activity Management System - Full Stack Application",
+  "scripts": {
+    "start": "echo 'Start both backend and frontend servers manually'",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "build-backend": "cd backend && npm install",
+    "build-frontend": "cd frontend && npm install && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/stuact"
+  },
+  "keywords": [
+    "student",
+    "activity",
+    "management",
+    "events",
+    "engagement",
+    "fullstack",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
